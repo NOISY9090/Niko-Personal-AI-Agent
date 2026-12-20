@@ -289,4 +289,4 @@ Mark LVII/
     └── certs/                # Self-signed TLS pair for the phone dashboard — generated locally (git-ignored)
 ```
 
-| Instagram | [@fatihmakes](https://www.instagram.com/fatihmakes) |
+
